@@ -1,0 +1,3 @@
+NSCameraUsageDescription = "ZeitLotse nutzt die Kamera, um Dienstpläne und AU-/Urlaubsnachweise lokal per OCR auszulesen.";
+NSPhotoLibraryUsageDescription = "ZeitLotse importiert ausgewählte Fotos lokal.";
+NSFaceIDUsageDescription = "Mit Face ID entsperrst du dein Zeitkonto.";

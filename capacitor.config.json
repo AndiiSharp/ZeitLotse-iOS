@@ -1,0 +1,21 @@
+{
+  "appId": "de.zeitlotse.ios",
+  "appName": "ZeitLotse",
+  "webDir": "www",
+  "backgroundColor": "#0F2A44",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0F2A44",
+    "scrollEnabled": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "launchShowDuration": 400,
+      "launchFadeOutDuration": 250,
+      "backgroundColor": "#0F2A44",
+      "showSpinner": false
+    }
+  }
+}
