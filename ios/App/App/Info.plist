@@ -7,15 +7,15 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>de</string>
 	<key>CFBundleLocalizations</key>
-	<array><string>de</string><string>en</string></array>
+	<array><string>de</string></array>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>NSCameraUsageDescription</key>
-	<string>ZeitLotse nutzt die Kamera, um Dienstpläne und Bescheinigungen zu scannen. Die Bilder bleiben auf deinem Gerät.</string>
+	<string>ZeitLotse nutzt die Kamera, um Stundenzettel zu lesen und Unterlagen zu fotografieren. Die Bilder bleiben auf deinem Gerät.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>ZeitLotse liest von dir ausgewählte Fotos von Dienstpläne und Bescheinigungenn ein. Die Bilder bleiben auf deinem Gerät.</string>
+	<string>ZeitLotse übernimmt von dir ausgewählte Fotos von Unterlagen. Die Bilder bleiben auf deinem Gerät.</string>
 	<key>NSFaceIDUsageDescription</key>
-	<string>Mit Face ID entsperrst du deine Verträge.</string>
+	<string>Mit Face ID entsperrst du ZeitLotse.</string>
 	<key>CFBundleDisplayName</key>
         <string>ZeitLotse</string>
 	<key>CFBundleExecutable</key>

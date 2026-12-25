@@ -1,3 +1,0 @@
-NSCameraUsageDescription = "ZeitLotse uses the camera to scan shift plans locally via OCR.";
-NSPhotoLibraryUsageDescription = "ZeitLotse imports selected photos locally.";
-NSFaceIDUsageDescription = "Use Face ID to unlock ZeitLotse.";
